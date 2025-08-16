@@ -23,8 +23,9 @@ wheels/
 .installed.cfg
 *.egg
 
-# Streamlit
-.streamlit/
+# Streamlit cache
+.streamlit/cache/
+.streamlit/secrets.toml
 
 # IDE
 .vscode/
